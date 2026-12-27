@@ -1,8 +1,9 @@
 # Telegram-RAG-Bot
 
+
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,pytest,fastapi,langchain,langgraph,ollama,typescript,html,css,vue,pinia,tailwindcss,docker,git"/>
+    <img src="https://skillicons.dev/icons?i=mysql,python,fastapi,typescript,html,css,nodejs,vue,pinia,tailwindcss,vite,vitest,docker,git,githubactions,aws&perline=8"/>
   </a>
 </p>
 
