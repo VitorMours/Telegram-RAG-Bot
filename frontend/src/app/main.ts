@@ -7,6 +7,6 @@ import './style.css';
 
 
 createApp(App)
-  .createPinia()
+  .use(createPinia())
   .use(router)
   .mount('#app');

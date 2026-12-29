@@ -1,7 +1,6 @@
 from enum import Enum 
 
 
-class PromptType(Enum):
-    """Enum for different types of prompts."""
-    SYSTEM = "system"
-    USER = "user"
+class Prompts(Enum):
+    """Prompts Enum class to define the different types of prompts used in the application."""
+    INITIAL = ""
