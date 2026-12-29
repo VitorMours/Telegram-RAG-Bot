@@ -1,7 +1,7 @@
 from sqlalchemy import String 
 from fastapi import Depends 
 from typing import Annotated 
-from sqlalchemy import create_engine, Session
+from sqlalchemy import create_engine
 from src.config import get_settings
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 

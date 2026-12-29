@@ -11,9 +11,9 @@ settings = get_settings()
     # yield 
 
 app = FastAPI(
-    lifespan=lifespan,
-    docs_url = "/docs" if settings.enable_docs else None
-    redoc_url = "/redoc" if settings.enable_docs else None
+    # lifespan=lifespan,
+    docs_url = "/docs" if settings.enable_docs else None,
+    redoc_url = "/redoc" if settings.enable_docs else None,
 )
 
 
