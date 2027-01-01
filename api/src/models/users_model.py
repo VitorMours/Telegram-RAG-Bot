@@ -28,8 +28,17 @@ class User(Base):
         onupdate=func.now()
     )
 
+    # Relationship
     credentials: Mapped["Credentials"] = relationship( # type: ignore
         back_populates="user",
         uselist=False,
         cascade="all, delete-orphan",
     )
+
+    # Properties 
+
+    @property
+    def full_name(self) -> str:
+        if self.last_name:
+            return f"{self.first_name} {self.last_name}"
+        return self.first_name
