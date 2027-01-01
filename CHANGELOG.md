@@ -12,6 +12,13 @@
 - [ ] Crair teste para os schemas de autenticação e autorização
 
 
+### 0.0.3
+
+* Conexão entre API e Ollama
+* Funcionamento de questoes
+* Adição do client do qdrant
+
+
 ### 0.0.2
 
 * Criação de algum testes do  modelo de usuario (precisa de cobertura)
