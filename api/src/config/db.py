@@ -12,7 +12,7 @@ class Base(DeclarativeBase):
     pass
 
 
-def get_session() -> Session:
+def get_session() -> Session: # type: ignore
     with SessionLocal() as session:
         yield session
 

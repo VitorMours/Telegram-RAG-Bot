@@ -1,13 +1,5 @@
 # Telegram-RAG-Bot
 
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql,python,fastapi,typescript,html,css,nodejs,vue,pinia,tailwindcss,vite,vitest,docker,git,githubactions,aws&perline=8"/>
-  </a>
-</p>
-
-## Funcionamento e Stack
 O TRB é uma aplicação de exemplo, de forma a demonstrar a utilização de desenvolvimento de aplicações para criar um sistema de Inteligência Artificial, baseada em estruturas arquiteturais que aumentam a capacidade e as possibilidades presentes dentro dos nossos sistemas. A partir disso, temos que o fluxo de utilização da aplicação, se constata por ser uma aplicação puramente python, com o intuito de criar um sistema capaz de se comunicar com o usuário por meio de uma LLM, e além disso, fazer a consulta de documentos de forma a criar base teória e fundamentada de todos os dados que são usados para prover as informações que são questionadas. A partir disso, temos que as ferramentas utilizadas são:
 
 #### Linguagens e Frameworks
